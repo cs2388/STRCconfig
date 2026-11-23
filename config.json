@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated": "2026-11-16T16:51:14Z",
-  "strategyTotalBTC": 850849,
+  "updated": "2026-11-23T16:00:24Z",
+  "strategyTotalBTC": 851305,
   "usdReserve": {
-    "balanceUSD": 4750000000,
+    "balanceUSD": 3730000000,
     "monetizationCapacityUSD": 1250000000,
     "monetizationAvailableUSD": 1250000000,
-    "usdCash": 151200000
+    "usdCash": 1090000000
   },
   "blockedFilingDates": [
     "2026-06-01",
@@ -29,6 +29,17 @@
     }
   ],
   "confirmedPurchases": [
+    {
+      "date": "2026-11-23",
+      "btc": 457,
+      "totalValueUSD": 29600000,
+      "avgPriceUSD": 64898,
+      "filingDescription": "8-K Nov 23, 2026 · MSTR-funded period Nov 16–Nov 22",
+      "secURL": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/mstr-20261123.htm",
+      "fundingSource": "mstr",
+      "totalWeeklyBTC": 457,
+      "totalWeeklyProceeds": 29600000
+    },
     {
       "date": "2026-11-16",
       "btc": 485,
