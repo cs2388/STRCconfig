@@ -332,12 +332,12 @@
     "enabled": true
   },
   "preferredDividends": {
-    "asOf": "2026-06-30",
-    "source": "10-Q 0001050446-26-000044 preferred stock table; STRE converted from EUR 775.0M at 1.1817 (rate implied by Q1 dividends paid: $22,895k / (EUR 775,000k x 10%/4))",
+    "asOf": "2026-09-30",
+    "source": "10-Q 0001050446-26-000060 preferred stock table (balance date 2026-09-30); STRE converted from EUR 775.0M at 1.138 (rate implied by Q3 dividends paid: $22,048k / (EUR 775,000k x 10%/4))",
     "instruments": [
       {
         "ticker": "STRC",
-        "notionalUSD": 10489471000
+        "notionalUSD": 9096453000
       },
       {
         "ticker": "STRF",
@@ -356,7 +356,7 @@
       },
       {
         "ticker": "STRE",
-        "notionalUSD": 915800000,
+        "notionalUSD": 881950000,
         "ratePct": 10.0
       }
     ]
