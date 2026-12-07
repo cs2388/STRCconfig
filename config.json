@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated": "2026-11-30T13:15:30Z",
-  "strategyTotalBTC": 852500,
+  "updated": "2026-12-07T17:51:26Z",
+  "strategyTotalBTC": 853000,
   "usdReserve": {
-    "balanceUSD": 3710000000,
+    "balanceUSD": 3700000000,
     "monetizationCapacityUSD": 1250000000,
     "monetizationAvailableUSD": 1250000000,
-    "usdCash": 810600000
+    "usdCash": 813500000
   },
   "blockedFilingDates": [
     "2026-06-01",
